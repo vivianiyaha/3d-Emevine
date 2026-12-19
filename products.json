@@ -1,0 +1,361 @@
+[
+  {
+    "id": "P11",
+    "name": "Atlas",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Woody",
+    "vibe": "Masculine",
+    "price": 22000,
+    "color": "#1B2A6B",
+    "notes": {
+      "top": [
+        "Bergamot",
+        "Grapefruit"
+      ],
+      "heart": [
+        "Cedar",
+        "Lavender"
+      ],
+      "base": [
+        "Amber",
+        "Vetiver"
+      ]
+    },
+    "longevity": 7,
+    "sillage": 6,
+    "batch": "EMV-B2612-01",
+    "expiry": "2029-12",
+    "stock": 48,
+    "low": 10,
+    "tag": "Bestseller",
+    "img": "/images/products/atlas.webp"
+  },
+  {
+    "id": "P12",
+    "name": "Allure",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Floral",
+    "vibe": "Feminine",
+    "price": 26000,
+    "color": "#000066",
+    "notes": {
+      "top": [
+        "Pear",
+        "Pink pepper"
+      ],
+      "heart": [
+        "Jasmine",
+        "Peony"
+      ],
+      "base": [
+        "White musk",
+        "Sandalwood"
+      ]
+    },
+    "longevity": 8,
+    "sillage": 7,
+    "batch": "EMV-B2612-02",
+    "expiry": "2029-12",
+    "stock": 52,
+    "low": 10,
+    "tag": "Bestseller",
+    "img": "/images/products/allure.webp"
+  },
+  {
+    "id": "P13",
+    "name": "Enchant",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Gourmand",
+    "vibe": "Feminine",
+    "price": 26000,
+    "color": "#C0268F",
+    "notes": {
+      "top": [
+        "Raspberry",
+        "Mandarin"
+      ],
+      "heart": [
+        "Rose",
+        "Orchid"
+      ],
+      "base": [
+        "Vanilla",
+        "Musk"
+      ]
+    },
+    "longevity": 8,
+    "sillage": 7,
+    "batch": "EMV-B2612-03",
+    "expiry": "2029-12",
+    "stock": 40,
+    "low": 10,
+    "tag": "Bestseller",
+    "img": "/images/products/enchant.webp"
+  },
+  {
+    "id": "P14",
+    "name": "Gold",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Oriental",
+    "vibe": "Unisex",
+    "price": 28000,
+    "color": "#C8A14A",
+    "notes": {
+      "top": [
+        "Saffron",
+        "Cardamom"
+      ],
+      "heart": [
+        "Oud",
+        "Rose"
+      ],
+      "base": [
+        "Amber",
+        "Sandalwood"
+      ]
+    },
+    "longevity": 9,
+    "sillage": 8,
+    "batch": "EMV-B2612-04",
+    "expiry": "2029-12",
+    "stock": 36,
+    "low": 10,
+    "tag": "Bestseller",
+    "img": "/images/products/gold.webp"
+  },
+  {
+    "id": "P15",
+    "name": "Eclipse",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Woody",
+    "vibe": "Unisex",
+    "price": 26000,
+    "color": "#8A6A1F",
+    "notes": {
+      "top": [
+        "Black pepper",
+        "Bergamot"
+      ],
+      "heart": [
+        "Violet leaf",
+        "Incense"
+      ],
+      "base": [
+        "Oakmoss",
+        "Tonka"
+      ]
+    },
+    "longevity": 8,
+    "sillage": 7,
+    "batch": "EMV-B2612-05",
+    "expiry": "2029-12",
+    "stock": 30,
+    "low": 10,
+    "tag": "New",
+    "img": "/images/products/eclipse.webp"
+  },
+  {
+    "id": "P04",
+    "name": "Oud Nectar Oil",
+    "cat": "Oil Perfumes",
+    "size": "15ml spray",
+    "family": "Oriental",
+    "vibe": "Unisex",
+    "price": 14000,
+    "color": "#8A4B08",
+    "notes": {
+      "top": [
+        "Saffron"
+      ],
+      "heart": [
+        "Oud",
+        "Rose"
+      ],
+      "base": [
+        "Amber",
+        "Musk"
+      ]
+    },
+    "longevity": 10,
+    "sillage": 6,
+    "batch": "EMV-O2611-01",
+    "expiry": "2029-11",
+    "stock": 27,
+    "low": 8,
+    "tag": "Bestseller"
+  },
+  {
+    "id": "P05",
+    "name": "Amber Silk Oil",
+    "cat": "Oil Perfumes",
+    "size": "10ml spray",
+    "family": "Gourmand",
+    "vibe": "Feminine",
+    "price": 9500,
+    "color": "#B7791F",
+    "notes": {
+      "top": [
+        "Caramel"
+      ],
+      "heart": [
+        "Orchid",
+        "Honey"
+      ],
+      "base": [
+        "Vanilla",
+        "Tonka"
+      ]
+    },
+    "longevity": 9,
+    "sillage": 5,
+    "batch": "EMV-O2611-02",
+    "expiry": "2029-11",
+    "stock": 50,
+    "low": 10
+  },
+  {
+    "id": "P06",
+    "name": "Navy Noir Oil",
+    "cat": "Oil Perfumes",
+    "size": "10ml spray",
+    "family": "Woody",
+    "vibe": "Masculine",
+    "price": 9000,
+    "color": "#1A1A8C",
+    "notes": {
+      "top": [
+        "Lavender"
+      ],
+      "heart": [
+        "Vetiver"
+      ],
+      "base": [
+        "Cedar",
+        "Leather"
+      ]
+    },
+    "longevity": 9,
+    "sillage": 5,
+    "batch": "EMV-O2610-03",
+    "expiry": "2029-09",
+    "stock": 6,
+    "low": 8
+  },
+  {
+    "id": "P07",
+    "name": "Grape Sorbet Mist",
+    "cat": "Body Mists",
+    "size": "250ml",
+    "family": "Fresh",
+    "vibe": "Feminine",
+    "price": 8500,
+    "color": "#5B3FA0",
+    "notes": {
+      "top": [
+        "Grape",
+        "Citrus"
+      ],
+      "heart": [
+        "Peony"
+      ],
+      "base": [
+        "White musk"
+      ]
+    },
+    "longevity": 4,
+    "sillage": 4,
+    "batch": "EMV-M2611-01",
+    "expiry": "2028-11",
+    "stock": 90,
+    "low": 20
+  },
+  {
+    "id": "P08",
+    "name": "Green Leaf Mist",
+    "cat": "Body Mists",
+    "size": "250ml",
+    "family": "Fresh",
+    "vibe": "Unisex",
+    "price": 8500,
+    "color": "#13A538",
+    "notes": {
+      "top": [
+        "Green tea",
+        "Lime"
+      ],
+      "heart": [
+        "Mint"
+      ],
+      "base": [
+        "Cedar"
+      ]
+    },
+    "longevity": 4,
+    "sillage": 4,
+    "batch": "EMV-M2611-02",
+    "expiry": "2028-11",
+    "stock": 75,
+    "low": 20
+  },
+  {
+    "id": "P09",
+    "name": "Midnight Vine Spray",
+    "cat": "Body Sprays",
+    "size": "200ml",
+    "family": "Woody",
+    "vibe": "Masculine",
+    "price": 7500,
+    "color": "#1E293B",
+    "notes": {
+      "top": [
+        "Grapefruit"
+      ],
+      "heart": [
+        "Juniper"
+      ],
+      "base": [
+        "Vetiver",
+        "Amber"
+      ]
+    },
+    "longevity": 5,
+    "sillage": 5,
+    "batch": "EMV-S2611-01",
+    "expiry": "2028-11",
+    "stock": 120,
+    "low": 25
+  },
+  {
+    "id": "P10",
+    "name": "Velvet Fig Spray",
+    "cat": "Body Sprays",
+    "size": "200ml",
+    "family": "Gourmand",
+    "vibe": "Unisex",
+    "price": 7500,
+    "color": "#6B2D5C",
+    "notes": {
+      "top": [
+        "Fig leaf"
+      ],
+      "heart": [
+        "Coconut milk"
+      ],
+      "base": [
+        "Vanilla",
+        "Sandalwood"
+      ]
+    },
+    "longevity": 5,
+    "sillage": 5,
+    "batch": "EMV-S2610-02",
+    "expiry": "2028-10",
+    "stock": 0,
+    "low": 25
+  }
+]

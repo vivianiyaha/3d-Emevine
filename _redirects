@@ -1,0 +1,6 @@
+/admin         /admin.html       200
+/dashboard     /dashboard.html   200
+/track         /index.html       200
+/distributors  /index.html       200
+/pay           /index.html       200
+/api/*         /.netlify/functions/:splat   200

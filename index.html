@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Emevine Perfumes | Fragrance made in Nigeria</title>
+<meta name="description" content="Emevine: Embrace Exquisite Elegance. Perfumes, oil perfumes, body mists and body sprays made in Nigeria. Retail, wholesale and distributor pricing, delivered across Nigeria.">
+<meta name="theme-color" content="#000066">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="https://js.paystack.co/v1/inline.js" defer></script>
+</head>
+<body data-page="store">
+<div id="install" class="install" role="dialog" aria-label="Install Emevine" hidden><p id="installMsg">Install Emevine on your phone for faster ordering.</p><button type="button" class="btn green" id="installBtn">Install Emevine App</button><button type="button" class="btn ghost" id="installX">Not now</button></div>
+<header class="top"><div class="wrap bar-row">
+  <a href="/" class="logo" data-logo aria-label="Emevine home"></a>
+  <nav class="nav" id="mainNav" aria-label="Main"><a href="#shop">Shop</a><a href="#wholesale">Wholesale</a><a href="#distributors">Distributors</a><a href="#track">Track order</a><a href="#contact">Contact</a></nav>
+  <div class="acts"><button class="btn ghost" id="quizBtn">Find my scent</button><button class="btn ghost" id="acctBtn">Sign in</button><button class="btn" id="cartBtn">Cart (<span id="cartN">0</span>)</button><button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-copy"><span class="eyebrow">Embrace Exquisite Elegance</span>
+  <h1>Scents made in Nigeria, worn everywhere.</h1>
+  <p>Perfumes, oil perfumes, body mists and body sprays. Delivered across Nigeria, with wholesale pricing that unlocks as you order more.</p>
+  <div class="row"><a class="btn white" href="#shop">Shop fragrances</a><button class="btn outline" id="quizBtn2">Find my scent</button></div>
+  <ul class="hero-facts"><li><b id="heroCount">10</b><span>signature fragrances</span></li><li><b>5% to 15%</b><span>quantity savings</span></li><li><b>Nationwide</b><span>delivery</span></li></ul></div>
+  <div class="hero-art" data-hero></div>
+</div></section>
+
+<section class="wrap sec"><div class="chips" id="catChips"></div></section>
+<section class="wrap sec" id="best"><h2>Bestsellers</h2><div class="grid" id="bestGrid"></div></section>
+
+<section class="soft sec" id="shop"><div class="wrap">
+  <h2>All fragrances</h2>
+  <div class="filters">
+    <label>Scent family<select id="fFam"><option value="">All</option><option>Woody</option><option>Floral</option><option>Gourmand</option><option>Fresh</option><option>Oriental</option></select></label>
+    <label>Vibe<select id="fVibe"><option value="">All</option><option>Unisex</option><option>Feminine</option><option>Masculine</option></select></label>
+    <label>Max price<select id="fMax"><option value="0">Any</option><option value="10000">Up to ₦10,000</option><option value="20000">Up to ₦20,000</option><option value="40000">Up to ₦40,000</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div><p id="empty" class="mute" hidden>No fragrance matches these filters. Clear a filter to see more.</p>
+</div></section>
+
+<section class="wrap sec" id="wholesale"><div class="callout">
+  <div><h2>Buying for a shop, salon or pharmacy?</h2><p>Open a Business account to see wholesale prices everywhere in the store, download proforma invoices, and order many SKUs from one quick-order sheet. Buy 6 or more of any item for 5% off, 24 or more for 15% off. Larger discounts are available only with an authorized promo or referral code.</p></div>
+  <button class="btn green" id="bizBtn">Open a Business account</button></div></section>
+
+<section class="soft sec"><div class="wrap"><h2>What customers say</h2><div class="grid three">
+  <blockquote class="card">It lasts through a full day in Lagos heat. People ask what I'm wearing.<footer class="mute">Sample review, replace with real customer</footer></blockquote>
+  <blockquote class="card">Ordered 24 body sprays for my boutique and the wholesale price applied by itself.<footer class="mute">Sample review, replace with real customer</footer></blockquote>
+  <blockquote class="card">Tracked my order from packaging to my door in Abuja. No surprises.<footer class="mute">Sample review, replace with real customer</footer></blockquote></div></div></section>
+
+<section class="wrap sec" id="distributors"><h2>Become an Emevine distributor</h2>
+<div class="two">
+  <div class="card"><h3>Profit calculator</h3>
+    <label class="f">Distributor tier<select id="dTier"><option value="0">Retailer</option><option value="1">Regional Distributor</option><option value="2">State Major Distributor</option></select></label>
+    <dl class="kv" id="dOut"></dl><p class="mute small">Estimates assume stock bought at tier price and sold at retail. Final terms are confirmed on application.</p></div>
+  <form class="card" name="distributor-application" method="POST" data-netlify="true" netlify-honeypot="bot" id="distForm">
+    <input type="hidden" name="form-name" value="distributor-application"><p hidden><label>Skip <input name="bot"></label></p>
+    <h3>Apply now</h3>
+    <label class="f">Full name<input name="name" required></label>
+    <label class="f">WhatsApp number<input name="phone" type="tel" required></label>
+    <label class="f">State<input name="state" required></label>
+    <label class="f">Tier<select name="tier"><option>Retailer</option><option>Regional Distributor</option><option>State Major Distributor</option></select></label>
+    <label class="f">Tell us about your business<textarea name="message" rows="3"></textarea></label>
+    <button class="btn" type="submit">Submit application</button></form>
+</div></section>
+
+<section class="soft sec" id="track"><div class="wrap narrow"><h2>Track your order</h2>
+  <form id="trackForm" class="card"><label class="f">Order ID<input name="id" placeholder="EMV-2026-1001" required></label>
+  <label class="f">Email or phone used on the order<input name="who" required></label><button class="btn" type="submit">Track order</button></form>
+  <div id="trackOut"></div></div></section>
+<section class="wrap sec" id="contact"><h2>Contact Emevine</h2><p class="mute lead">Questions about an order, wholesale or becoming a distributor? Reach us any time.</p>
+<div class="contact-grid">
+  <a class="card cc" href="tel:09056094332"><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.25 1z"/></svg></span><b>Call us</b><span>0905 609 4332</span></a>
+  <a class="card cc" href="mailto:emevine@gmail.com"><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L4.5 7v.1L12 12.2 19.5 7.1V7L12 12.2z"/></svg></span><b>Email</b><span>emevine@gmail.com</span></a>
+  <div class="card cc"><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg></span><b>Visit us</b><span>7 Onovruke Lane, Alegbo</span></div>
+  <div class="card cc"><span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg></span><b>Follow us</b>
+    <span class="soc"><a href="https://www.facebook.com/emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="Emevine on Facebook">Facebook</a><a href="https://www.instagram.com/emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="Emevine on Instagram">Instagram</a><a href="https://www.tiktok.com/@emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="Emevine on TikTok">TikTok</a></span></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <div class="foot-brand"><a class="logo light" data-logo href="/"></a><p class="foot-slogan">Embrace Exquisite Elegance</p><p class="foot-sm">Fragrance made in Nigeria.</p></div>
+  <div><h4>Shop</h4><a href="#shop">All fragrances</a><a href="#wholesale">Wholesale</a><a href="#distributors">Distributors</a><a href="#track">Track order</a></div>
+  <div><h4>Contact</h4><a href="tel:09056094332">0905 609 4332</a><a href="mailto:emevine@gmail.com">emevine@gmail.com</a><span>7 Onovruke Lane, Alegbo</span></div>
+  <div><h4>Follow</h4><div class="soc-i">
+    <a href="https://www.facebook.com/emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.8v8z"/></svg></a>
+    <a href="https://www.instagram.com/emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 2A3.5 3.5 0 004 7.5v9A3.5 3.5 0 007.5 20h9a3.5 3.5 0 003.5-3.5v-9A3.5 3.5 0 0016.5 4zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.2-3.2a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg></a>
+    <a href="https://www.tiktok.com/@emevineofficial" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v12.4a2.9 2.9 0 11-2.9-2.9c.3 0 .6 0 .9.1V8.3a6.1 6.1 0 105.2 6V8.9a7.4 7.4 0 004.3 1.4V7.1a4.3 4.3 0 01-4.3-4.3z"/></svg></a></div></div>
+</div><div class="wrap foot-base"><span>© 2026 Emevine Perfumes. All rights reserved.</span><a href="https://wa.me/2349056094332" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div></footer>
+
+<aside id="drawer" class="drawer" aria-label="Shopping cart"><div class="dh"><h3>Your cart</h3><button class="x" id="cartX" aria-label="Close cart">×</button></div><div id="cartBody"></div></aside>
+<div id="scrim" class="scrim"></div>
+<dialog id="dlg"><button class="x" id="dlgX" aria-label="Close">×</button><div id="dlgBody"></div></dialog>
+<script src="/catalog.js"></script><script src="/state.js"></script><script src="/app.js"></script>
+</body></html>
